@@ -1,0 +1,164 @@
+
+/* ESTILS GENERALS */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+}
+
+
+.capcalera {
+    height: 80px;
+    padding: 0 40px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2f6b47;
+}
+
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #333333;
+}
+
+.menu a:hover {
+    background-color: #2f6b47;
+    color: #ffffff;
+}
+
+/* BANNER */
+.banner {
+    background-color: #2f6b47;
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.banner h1 {
+    font-size: 40px;
+    margin: 0 0 15px 0;
+}
+
+.banner p {
+    font-size: 20px;
+    margin: 0;
+}
+
+/* CONTINGUT PRINCIPAL */
+.contingut {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.contingut h2 {
+    font-size: 30px;
+    text-align: center;
+    color: #333333;
+    margin-bottom: 30px;
+}
+
+
+.targetes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.targeta {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+}
+
+.targeta img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.targeta h3 {
+    font-size: 22px;
+    color: #2f6b47;
+}
+
+
+.peu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #333333;
+    color: #ffffff;
+}
+
+.peu p {
+    margin: 0;
+}
+
+/* ADAPTACIÓ PER A TAULETES */
+@media (max-width: 800px) {
+    .targetes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ADAPTACIÓ PER A MÒBILS */
+@media (max-width: 550px) {
+    .capcalera {
+        height: auto;
+        padding: 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .banner {
+        padding: 40px 15px;
+    }
+
+    .banner h1 {
+        font-size: 30px;
+    }
+
+    .banner p {
+        font-size: 18px;
+    }
+
+    .targetes {
+        grid-template-columns: 1fr;
+    }
+
+    .peu {
+        flex-direction: column;
+        gap: 10px;
+        padding: 20px;
+        text-align: center;
+    }
+}
+
